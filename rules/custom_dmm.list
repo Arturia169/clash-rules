@@ -1,0 +1,9 @@
+# ============================================================
+# DMM / 艦これ —— 全系强制走日本节点
+# 舰C 自 2024/12 起各镇守府静态 IP 改为 w0X*.kancolle-server.com 域名
+# ============================================================
+DOMAIN-SUFFIX,dmm.com
+DOMAIN-SUFFIX,dmm.co.jp
+DOMAIN-SUFFIX,dmmgames.com
+DOMAIN-SUFFIX,dmm-extension.com
+DOMAIN-SUFFIX,kancolle-server.com

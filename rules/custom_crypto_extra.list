@@ -1,0 +1,55 @@
+# 加密货币 / Web3 补充名单（geosite category-cryptocurrency 未收录部分）
+# 匹配策略组: 💰 加密交易所
+# 与 UPPER: crypto_exchange (MetaCubeX geosite category-cryptocurrency) 互补使用
+# 已剔除 geosite 已覆盖的重复项（2026-11-29 对比，65 条 → 37 条）
+
+# ── 交易所补充 ──
+DOMAIN-SUFFIX,bnappb.com
+DOMAIN-SUFFIX,binance.im
+DOMAIN-SUFFIX,okx.im
+
+# ── 钱包 ──
+DOMAIN-SUFFIX,phantom.app
+DOMAIN-SUFFIX,phantom.com
+DOMAIN-SUFFIX,rabby.io
+DOMAIN-SUFFIX,tronlink.org
+
+# ── 区块浏览器 ──
+DOMAIN-SUFFIX,arbiscan.io
+DOMAIN-SUFFIX,basescan.org
+DOMAIN-SUFFIX,bscscan.com
+DOMAIN-SUFFIX,polygonscan.io
+DOMAIN-SUFFIX,solscan.io
+DOMAIN-SUFFIX,tronscan.org
+
+# ── RPC / 节点服务 ──
+DOMAIN-SUFFIX,alchemy.com
+DOMAIN-SUFFIX,ankr.com
+DOMAIN-SUFFIX,quicknode.com
+DOMAIN-SUFFIX,quiknode.pro
+DOMAIN-SUFFIX,publicnode.com
+DOMAIN-SUFFIX,chainlist.org
+
+# ── DeFi / DEX ──
+DOMAIN-SUFFIX,1inch.com
+DOMAIN-SUFFIX,pancakeswap.finance
+DOMAIN-SUFFIX,raydium.io
+DOMAIN-SUFFIX,jup.ag
+DOMAIN-SUFFIX,dexscreener.com
+DOMAIN-SUFFIX,dextools.io
+DOMAIN-SUFFIX,defillama.com
+DOMAIN-SUFFIX,revoke.cash
+DOMAIN-SUFFIX,jumper.exchange
+DOMAIN-SUFFIX,li.fi
+DOMAIN-SUFFIX,llama.fi
+
+# ── 公链官方 / 连接协议 ──
+DOMAIN-SUFFIX,solana.com
+DOMAIN-SUFFIX,ton.org
+DOMAIN-SUFFIX,toncenter.com
+DOMAIN-SUFFIX,walletconnect.network
+
+# ── 资讯 ──
+DOMAIN-SUFFIX,cointelegraph.com
+DOMAIN-SUFFIX,panewslab.com
+DOMAIN-SUFFIX,foresightnews.pro

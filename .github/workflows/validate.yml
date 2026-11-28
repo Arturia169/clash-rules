@@ -1,0 +1,19 @@
+name: validate-rules
+
+on:
+  push:
+    branches: [main]
+    paths: ['rules/**', 'configs/**', 'tools/**', '.github/workflows/**']
+  pull_request:
+    paths: ['rules/**', 'configs/**', 'tools/**']
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 安装 PyYAML
+        run: pip install --quiet pyyaml
+      - name: 校验规则文件与配置模板
+        run: bash tools/validate_rules.sh

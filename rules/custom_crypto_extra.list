@@ -1,11 +1,14 @@
-# 加密货币 / Web3 补充名单（geosite category-cryptocurrency 未收录部分）
-# 匹配策略组: 💰 加密交易所
-# 与 UPPER: crypto_exchange (MetaCubeX geosite category-cryptocurrency) 互补使用
-# 已剔除 geosite 已覆盖的重复项（2026-11-29 对比，65 条 → 37 条）
+# custom_crypto_extra.list — 加密货币 / Web3 补充名单（geosite 未收录部分）
+# 策略组: 💰 加密交易所
+# 引用: RULE-SET,custom_crypto_extra,💰 加密交易所
+# 消费者: mihomo
+# 与主配置的 crypto_exchange（MetaCubeX geosite category-cryptocurrency）互补使用。
+# 只收录 geosite 未覆盖的域名：钱包、RPC、区块浏览器、DeFi/DEX、公链官网、资讯。
+# 2026-11-29 对比：65 条候选中有 37 条是 geosite 盲区，其余已剔除。
 
 # ── 交易所补充 ──
-DOMAIN-SUFFIX,bnappb.com
 DOMAIN-SUFFIX,binance.im
+DOMAIN-SUFFIX,bnappb.com
 DOMAIN-SUFFIX,okx.im
 
 # ── 钱包 ──
@@ -25,23 +28,23 @@ DOMAIN-SUFFIX,tronscan.org
 # ── RPC / 节点服务 ──
 DOMAIN-SUFFIX,alchemy.com
 DOMAIN-SUFFIX,ankr.com
+DOMAIN-SUFFIX,chainlist.org
+DOMAIN-SUFFIX,publicnode.com
 DOMAIN-SUFFIX,quicknode.com
 DOMAIN-SUFFIX,quiknode.pro
-DOMAIN-SUFFIX,publicnode.com
-DOMAIN-SUFFIX,chainlist.org
 
 # ── DeFi / DEX ──
 DOMAIN-SUFFIX,1inch.com
-DOMAIN-SUFFIX,pancakeswap.finance
-DOMAIN-SUFFIX,raydium.io
-DOMAIN-SUFFIX,jup.ag
+DOMAIN-SUFFIX,defillama.com
 DOMAIN-SUFFIX,dexscreener.com
 DOMAIN-SUFFIX,dextools.io
-DOMAIN-SUFFIX,defillama.com
-DOMAIN-SUFFIX,revoke.cash
 DOMAIN-SUFFIX,jumper.exchange
+DOMAIN-SUFFIX,jup.ag
 DOMAIN-SUFFIX,li.fi
 DOMAIN-SUFFIX,llama.fi
+DOMAIN-SUFFIX,pancakeswap.finance
+DOMAIN-SUFFIX,raydium.io
+DOMAIN-SUFFIX,revoke.cash
 
 # ── 公链官方 / 连接协议 ──
 DOMAIN-SUFFIX,solana.com
@@ -51,5 +54,5 @@ DOMAIN-SUFFIX,walletconnect.network
 
 # ── 资讯 ──
 DOMAIN-SUFFIX,cointelegraph.com
-DOMAIN-SUFFIX,panewslab.com
 DOMAIN-SUFFIX,foresightnews.pro
+DOMAIN-SUFFIX,panewslab.com

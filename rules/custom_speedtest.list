@@ -1,13 +1,13 @@
-# 节点测速平台域名
-# 匹配策略组: 🚀 节点测速
-# FAST 使用 Netflix CDN，交由主配置的 Netflix 规则统一分流。
-# www.gstatic.com 交由 Google 规则分流；节点健康检查通过各节点直接发起。
+# custom_speedtest.list — 节点测速平台
+# 策略组: 🚀 节点测速
+# 引用: RULE-SET,custom_speedtest,🚀 节点测速
+# 消费者: mihomo · Loon
+#
+# FAST 走 Netflix CDN、www.gstatic.com 走 Google 规则、节点健康检查由各节点直连发起，都不在此列。关键词规则覆盖运营商自建测速主机。
 
-DOMAIN,speed.cloudflare.com
-DOMAIN-SUFFIX,speedtest.net
-# 运营商自建服务器可能使用自己的域名，例如 losangeles.ca.speedtest.frontier.com。
-# 关键词覆盖 speedtest / ookla 测速主机；不按 8080 端口兜底，以免影响其他服务。
-DOMAIN-KEYWORD,speedtest
-DOMAIN-KEYWORD,ookla
-DOMAIN-SUFFIX,measurementlab.net
 DOMAIN-SUFFIX,measurement-lab.org
+DOMAIN-SUFFIX,measurementlab.net
+DOMAIN-SUFFIX,speedtest.net
+DOMAIN,speed.cloudflare.com
+DOMAIN-KEYWORD,ookla
+DOMAIN-KEYWORD,speedtest

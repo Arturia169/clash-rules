@@ -1,15 +1,19 @@
-# 主流加密货币交易所手动补充名单
-# 匹配策略组: 💰 加密交易所
+# custom_crypto.list — 加密货币交易所补充（币安 / OKX / Bybit / Gate / MEXC）
+# 策略组: 💰 加密交易所
+# 引用: RULE-SET,custom_crypto,💰 加密交易所
+# 消费者: Loon
+#
+# mihomo 侧不再引用本文件：交易所域名已由 geosite category-cryptocurrency + custom_crypto_extra.list 覆盖。保留原路径仅为兼容 Loon。
 
+DOMAIN-SUFFIX,binance.cloud
+DOMAIN-SUFFIX,binance.com
+DOMAIN-SUFFIX,binance.im
 DOMAIN-SUFFIX,bnappb.com
 DOMAIN-SUFFIX,bntrace.com
-DOMAIN-SUFFIX,binance.com
-DOMAIN-SUFFIX,binance.cloud
-DOMAIN-SUFFIX,binance.im
-DOMAIN-SUFFIX,okx.com
-DOMAIN-SUFFIX,okx-dns.com
-DOMAIN-SUFFIX,okx.im
 DOMAIN-SUFFIX,bybit.com
-DOMAIN-SUFFIX,gate.io
 DOMAIN-SUFFIX,gate.com
+DOMAIN-SUFFIX,gate.io
 DOMAIN-SUFFIX,mexc.com
+DOMAIN-SUFFIX,okx-dns.com
+DOMAIN-SUFFIX,okx.com
+DOMAIN-SUFFIX,okx.im

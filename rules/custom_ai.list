@@ -1,4 +1,8 @@
-# 自用 AI 平台补充
-# 匹配策略组: 🤖 AI
+# custom_ai.list — 自用 AI 平台与镜像补充
+# 策略组: 🤖 AI
+# 引用: RULE-SET,custom_ai,🤖 AI
+# 消费者: mihomo · Loon
+#
+# 仅人工确认需要走 AI 组的端点；OpenAI/Anthropic/Google 官方域名由主配置的 ai 规则集覆盖。
 
 DOMAIN-SUFFIX,api.freestyle.cc.cd

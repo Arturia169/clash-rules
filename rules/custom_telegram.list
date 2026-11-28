@@ -1,5 +1,8 @@
-# Telegram 第三方客户端域名补充（Nicegram）
-# 匹配策略组: 📲 Telegram
-# 官方域名与 IP 交由主配置的公共 telegram_domain / telegram_ip 规则集维护。
+# custom_telegram.list — Telegram 第三方客户端补充（Nicegram）
+# 策略组: 📲 Telegram
+# 引用: RULE-SET,custom_telegram,📲 Telegram
+# 消费者: mihomo · Loon
+#
+# Telegram 官方域名与 IP 由主配置的公共 telegram_domain / telegram_ip 规则集维护。
 
 DOMAIN-SUFFIX,nicegram.app

@@ -1,5 +1,9 @@
-# Google 商店与特殊域名分流补充
-# 匹配策略组: 🍀 Google
+# custom_google.list — Google Play 与国区特殊加速域名
+# 策略组: 🍀 Google
+# 引用: RULE-SET,custom_google,🍀 Google
+# 消费者: mihomo · Loon
+#
+# 只补 googleapis.cn 一类被公共规则集漏掉的国区域名。
 
 DOMAIN-SUFFIX,googleapis.cn
 DOMAIN-SUFFIX,xn--ngstr-lra8j.com

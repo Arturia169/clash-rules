@@ -1,9 +1,12 @@
-# ============================================================
-# DMM / 艦これ —— 全系强制走日本节点
-# 舰C 自 2024/12 起各镇守府静态 IP 改为 w0X*.kancolle-server.com 域名
-# ============================================================
-DOMAIN-SUFFIX,dmm.com
-DOMAIN-SUFFIX,dmm.co.jp
-DOMAIN-SUFFIX,dmmgames.com
+# custom_dmm.list — DMM 全系与艦これ（含各镇守府服务器域名）
+# 策略组: 🇯🇵 日本节点
+# 引用: RULE-SET,custom_dmm,🇯🇵 日本节点
+# 消费者: mihomo · Loon
+#
+# 舰C 自 2024/12 起各镇守府为 w0X*.kancolle-server.com，仅写 dmm.com 会漏掉游戏本体。
+
 DOMAIN-SUFFIX,dmm-extension.com
+DOMAIN-SUFFIX,dmm.co.jp
+DOMAIN-SUFFIX,dmm.com
+DOMAIN-SUFFIX,dmmgames.com
 DOMAIN-SUFFIX,kancolle-server.com

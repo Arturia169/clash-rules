@@ -1,11 +1,15 @@
-# 自用开发 / 搜索 / MCP 工具链 / 常用外网代理
-# 匹配策略组: 🚀 默认代理
+# custom_proxy.list — 自用开发 / 搜索 / MCP 工具链 / 常用外网服务
+# 策略组: 🚀 默认代理
+# 引用: RULE-SET,custom_proxy,🚀 默认代理
+# 消费者: mihomo · Loon
+#
+# 只放「要固定走代理」的服务；公开大站交给主配置的公共规则集。
 
-DOMAIN-SUFFIX,tavily.com
-DOMAIN-SUFFIX,firecrawl.dev
-DOMAIN-SUFFIX,context7.com
-DOMAIN-SUFFIX,jevai.org
-DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,cline.bot
+DOMAIN-SUFFIX,context7.com
+DOMAIN-SUFFIX,firecrawl.dev
 DOMAIN-SUFFIX,hsex.icu
+DOMAIN-SUFFIX,jevai.org
 DOMAIN-SUFFIX,qichiyu.com
+DOMAIN-SUFFIX,tavily.com
+DOMAIN-SUFFIX,typesafe.ai

@@ -1,4 +1,4 @@
-# custom_crypto.list — 加密货币交易所补充（币安 / OKX / Bybit / Gate / MEXC）
+# custom_crypto.list — 加密货币交易所补充（币安 / OKX / Bybit / Gate / Krak / MEXC）
 # 策略组: 💰 加密交易所
 # 引用: RULE-SET,custom_crypto,💰 加密交易所
 # 消费者: Loon
@@ -13,6 +13,7 @@ DOMAIN-SUFFIX,bntrace.com
 DOMAIN-SUFFIX,bybit.com
 DOMAIN-SUFFIX,gate.com
 DOMAIN-SUFFIX,gate.io
+DOMAIN-SUFFIX,krak.app
 DOMAIN-SUFFIX,mexc.com
 DOMAIN-SUFFIX,okx-dns.com
 DOMAIN-SUFFIX,okx.com

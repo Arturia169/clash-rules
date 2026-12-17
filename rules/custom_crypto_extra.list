@@ -9,6 +9,7 @@
 # ── 交易所补充 ──
 DOMAIN-SUFFIX,binance.im
 DOMAIN-SUFFIX,bnappb.com
+DOMAIN-SUFFIX,krak.app
 DOMAIN-SUFFIX,okx.im
 
 # ── 钱包 ──

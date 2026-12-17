@@ -3,8 +3,8 @@
 # 引用: RULE-SET,custom_crypto_extra,💰 加密交易所
 # 消费者: mihomo
 # 与主配置的 crypto_exchange（MetaCubeX geosite category-cryptocurrency）互补使用。
-# 只收录 geosite 未覆盖的域名：钱包、RPC、区块浏览器、DeFi/DEX、公链官网、资讯。
-# 2026-11-29 对比：65 条候选中有 37 条是 geosite 盲区，其余已剔除。
+# 只收录 geosite 未覆盖的域名：交易所补充、Perp DEX/终端、预测市场、钱包/卡、RPC、区块浏览器、DeFi/跨链、公链、数据与资讯。
+# 2026-12-17 盘点更新：在原 38 条基础上补齐 2026 年末主流 Web3 平台（106 条 geosite 盲区，已排除重复与国内域名）。
 
 # ── 交易所补充 ──
 DOMAIN-SUFFIX,binance.im
@@ -12,48 +12,162 @@ DOMAIN-SUFFIX,bnappb.com
 DOMAIN-SUFFIX,krak.app
 DOMAIN-SUFFIX,okx.im
 
-# ── 钱包 ──
+# ── Perp DEX 与链上交易终端 ──
+DOMAIN-SUFFIX,asterdex.com
+DOMAIN-SUFFIX,axiom.trade
+DOMAIN-SUFFIX,backpack.app
+DOMAIN-SUFFIX,backpack.exchange
+DOMAIN-SUFFIX,drift.trade
+DOMAIN-SUFFIX,edgex.exchange
+DOMAIN-SUFFIX,extended.exchange
+DOMAIN-SUFFIX,four.meme
+DOMAIN-SUFFIX,gmx.io
+DOMAIN-SUFFIX,paradex.trade
+DOMAIN-SUFFIX,pump.fun
+DOMAIN-SUFFIX,variational.io
+
+# ── 预测市场 ──
+DOMAIN-SUFFIX,limitless.exchange
+DOMAIN-SUFFIX,opinion.trade
+
+# ── 钱包、账号认证与加密卡 ──
+DOMAIN-SUFFIX,dynamic.xyz
+DOMAIN-SUFFIX,gnosispay.com
+DOMAIN-SUFFIX,kast.xyz
+DOMAIN-SUFFIX,ledger.com
 DOMAIN-SUFFIX,phantom.app
 DOMAIN-SUFFIX,phantom.com
+DOMAIN-SUFFIX,privy.io
 DOMAIN-SUFFIX,rabby.io
+DOMAIN-SUFFIX,rainbow.me
+DOMAIN-SUFFIX,reown.com
+DOMAIN-SUFFIX,safe.global
 DOMAIN-SUFFIX,tronlink.org
+DOMAIN-SUFFIX,walletconnect.network
+DOMAIN-SUFFIX,zerion.io
 
 # ── 区块浏览器 ──
+DOMAIN-SUFFIX,aptoscan.com
 DOMAIN-SUFFIX,arbiscan.io
 DOMAIN-SUFFIX,basescan.org
+DOMAIN-SUFFIX,berascan.com
+DOMAIN-SUFFIX,blockscout.com
 DOMAIN-SUFFIX,bscscan.com
-DOMAIN-SUFFIX,polygonscan.io
+DOMAIN-SUFFIX,hypurrscan.io
+DOMAIN-SUFFIX,lineascan.build
+DOMAIN-SUFFIX,mantlescan.xyz
+DOMAIN-SUFFIX,mempool.space
+DOMAIN-SUFFIX,monadscan.com
+DOMAIN-SUFFIX,monadvision.com
+DOMAIN-SUFFIX,polygonscan.com
+DOMAIN-SUFFIX,scrollscan.com
 DOMAIN-SUFFIX,solscan.io
+DOMAIN-SUFFIX,sonicscan.org
+DOMAIN-SUFFIX,starkscan.co
+DOMAIN-SUFFIX,suiscan.xyz
+DOMAIN-SUFFIX,suivision.xyz
+DOMAIN-SUFFIX,tonviewer.com
 DOMAIN-SUFFIX,tronscan.org
+DOMAIN-SUFFIX,uniscan.xyz
 
-# ── RPC / 节点服务 ──
+# ── RPC / 节点与开发服务 ──
 DOMAIN-SUFFIX,alchemy.com
 DOMAIN-SUFFIX,ankr.com
 DOMAIN-SUFFIX,chainlist.org
+DOMAIN-SUFFIX,helius-rpc.com
+DOMAIN-SUFFIX,helius.dev
+DOMAIN-SUFFIX,moralis.io
 DOMAIN-SUFFIX,publicnode.com
 DOMAIN-SUFFIX,quicknode.com
 DOMAIN-SUFFIX,quiknode.pro
+DOMAIN-SUFFIX,tenderly.co
 
-# ── DeFi / DEX ──
+# ── DeFi / DEX / 借贷 / 收益 / RWA ──
 DOMAIN-SUFFIX,1inch.com
+DOMAIN-SUFFIX,aerodrome.finance
+DOMAIN-SUFFIX,cow.fi
+DOMAIN-SUFFIX,eigenlayer.xyz
+DOMAIN-SUFFIX,ethena.fi
+DOMAIN-SUFFIX,ether.fi
+DOMAIN-SUFFIX,euler.finance
+DOMAIN-SUFFIX,fluid.io
+DOMAIN-SUFFIX,jup.ag
+DOMAIN-SUFFIX,kamino.finance
+DOMAIN-SUFFIX,lido.fi
+DOMAIN-SUFFIX,meteora.ag
+DOMAIN-SUFFIX,morpho.org
+DOMAIN-SUFFIX,ondo.finance
+DOMAIN-SUFFIX,orca.so
+DOMAIN-SUFFIX,pancakeswap.finance
+DOMAIN-SUFFIX,pendle.finance
+DOMAIN-SUFFIX,raydium.io
+DOMAIN-SUFFIX,revoke.cash
+DOMAIN-SUFFIX,sky.money
+DOMAIN-SUFFIX,spark.fi
+DOMAIN-SUFFIX,velodrome.finance
+DOMAIN-SUFFIX,virtuals.io
+
+# ── 跨链路由与桥接 ──
+DOMAIN-SUFFIX,across.to
+DOMAIN-SUFFIX,debridge.com
+DOMAIN-SUFFIX,debridge.finance
+DOMAIN-SUFFIX,jumper.exchange
+DOMAIN-SUFFIX,layerzero.network
+DOMAIN-SUFFIX,layerzeroscan.com
+DOMAIN-SUFFIX,li.fi
+DOMAIN-SUFFIX,orbiter.finance
+DOMAIN-SUFFIX,relay.link
+DOMAIN-SUFFIX,stargate.finance
+DOMAIN-SUFFIX,wormhole.com
+DOMAIN-SUFFIX,wormholescan.io
+
+# ── 公链 / L2 与域名身份 ──
+DOMAIN-SUFFIX,abs.xyz
+DOMAIN-SUFFIX,aptosfoundation.org
+DOMAIN-SUFFIX,arbitrum.io
+DOMAIN-SUFFIX,berachain.com
+DOMAIN-SUFFIX,ens.domains
+DOMAIN-SUFFIX,hyperfoundation.org
+DOMAIN-SUFFIX,linea.build
+DOMAIN-SUFFIX,mantle.xyz
+DOMAIN-SUFFIX,monad.xyz
+DOMAIN-SUFFIX,optimism.io
+DOMAIN-SUFFIX,polygon.technology
+DOMAIN-SUFFIX,scroll.io
+DOMAIN-SUFFIX,solana.com
+DOMAIN-SUFFIX,soniclabs.com
+DOMAIN-SUFFIX,starknet.io
+DOMAIN-SUFFIX,sui.io
+DOMAIN-SUFFIX,ton.org
+DOMAIN-SUFFIX,toncenter.com
+DOMAIN-SUFFIX,unichain.org
+DOMAIN-SUFFIX,zksync.io
+
+# ── 行情、链上数据、NFT 与治理 ──
+DOMAIN-SUFFIX,arkm.com
+DOMAIN-SUFFIX,birdeye.so
+DOMAIN-SUFFIX,blur.io
 DOMAIN-SUFFIX,defillama.com
 DOMAIN-SUFFIX,dexscreener.com
 DOMAIN-SUFFIX,dextools.io
-DOMAIN-SUFFIX,jumper.exchange
-DOMAIN-SUFFIX,jup.ag
-DOMAIN-SUFFIX,li.fi
+DOMAIN-SUFFIX,dune.com
+DOMAIN-SUFFIX,galxe.com
+DOMAIN-SUFFIX,geckoterminal.com
+DOMAIN-SUFFIX,kaito.ai
+DOMAIN-SUFFIX,l2beat.com
 DOMAIN-SUFFIX,llama.fi
-DOMAIN-SUFFIX,pancakeswap.finance
-DOMAIN-SUFFIX,raydium.io
-DOMAIN-SUFFIX,revoke.cash
+DOMAIN-SUFFIX,magiceden.io
+DOMAIN-SUFFIX,nansen.ai
+DOMAIN-SUFFIX,rootdata.com
+DOMAIN-SUFFIX,snapshot.box
+DOMAIN-SUFFIX,snapshot.org
+DOMAIN-SUFFIX,sosovalue.com
+DOMAIN-SUFFIX,tensor.trade
+DOMAIN-SUFFIX,tokenomist.ai
 
-# ── 公链官方 / 连接协议 ──
-DOMAIN-SUFFIX,solana.com
-DOMAIN-SUFFIX,ton.org
-DOMAIN-SUFFIX,toncenter.com
-DOMAIN-SUFFIX,walletconnect.network
-
-# ── 资讯 ──
+# ── 资讯平台 ──
 DOMAIN-SUFFIX,cointelegraph.com
 DOMAIN-SUFFIX,foresightnews.pro
 DOMAIN-SUFFIX,panewslab.com
+DOMAIN-SUFFIX,techflowpost.com
+DOMAIN-SUFFIX,theblockbeats.info

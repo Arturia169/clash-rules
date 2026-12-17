@@ -1,23 +1,58 @@
-# custom_web3.list — Web3 链上生态、钱包、RPC、区块链浏览器、DeFi、资讯平台
+# custom_web3.list — Web3 链上生态、Perp DEX、预测市场、钱包、RPC、浏览器、DeFi、跨链、数据与资讯
 # 策略组: 🌐 Web3链上
 # 引用: RULE-SET,custom_web3,🌐 Web3链上
-# 消费者: Loon
-#
-# mihomo 侧已合并为单一策略组「💰 加密交易所」，由 custom_crypto_extra.list + geosite 承接；
-# 本文件保留原路径与内容，仅供仍引用「🌐 Web3链上」组的 Loon 配置使用。
+# 消费者: mihomo · Loon
+# 2026-12-17 补齐 2026 年末主流 Web3 平台域名；N100 mihomo 映射到「💰 加密交易所」，Loon 映射到「🌐 Web3链上」。
 
-# ── 钱包、连接协议与资产查询 ──
+# ── Perp DEX 与链上交易终端 ──
+DOMAIN-SUFFIX,asterdex.com
+DOMAIN-SUFFIX,axiom.trade
+DOMAIN-SUFFIX,backpack.app
+DOMAIN-SUFFIX,backpack.exchange
+DOMAIN-SUFFIX,drift.trade
+DOMAIN-SUFFIX,dydx.exchange
+DOMAIN-SUFFIX,edgex.exchange
+DOMAIN-SUFFIX,extended.exchange
+DOMAIN-SUFFIX,four.meme
+DOMAIN-SUFFIX,gmgn.ai
+DOMAIN-SUFFIX,gmx.io
+DOMAIN-SUFFIX,hyperliquid.xyz
+DOMAIN-SUFFIX,lighter.exchange
+DOMAIN-SUFFIX,lighter.xyz
+DOMAIN-SUFFIX,paradex.trade
+DOMAIN-SUFFIX,pump.fun
+DOMAIN-SUFFIX,variational.io
+
+# ── 预测市场 ──
+DOMAIN-SUFFIX,limitless.exchange
+DOMAIN-SUFFIX,opinion.trade
+DOMAIN-SUFFIX,polymarket.com
+
+# ── 钱包、连接协议、资产查询与加密卡 ──
 DOMAIN-SUFFIX,debank.com
+DOMAIN-SUFFIX,dynamic.xyz
+DOMAIN-SUFFIX,gnosispay.com
+DOMAIN-SUFFIX,kast.xyz
+DOMAIN-SUFFIX,ledger.com
 DOMAIN-SUFFIX,metamask.io
+DOMAIN-SUFFIX,onekey.so
 DOMAIN-SUFFIX,phantom.app
 DOMAIN-SUFFIX,phantom.com
+DOMAIN-SUFFIX,privy.io
 DOMAIN-SUFFIX,rabby.io
+DOMAIN-SUFFIX,rainbow.me
+DOMAIN-SUFFIX,reown.com
 DOMAIN-SUFFIX,revoke.cash
+DOMAIN-SUFFIX,safe.global
+DOMAIN-SUFFIX,trezor.io
 DOMAIN-SUFFIX,tronlink.org
+DOMAIN-SUFFIX,trustwallet.com
 DOMAIN-SUFFIX,walletconnect.com
 DOMAIN-SUFFIX,walletconnect.network
 DOMAIN-SUFFIX,walletconnect.org
 DOMAIN-SUFFIX,web3modal.org
+DOMAIN-SUFFIX,zapper.fi
+DOMAIN-SUFFIX,zerion.io
 
 # ── RPC 服务与网络配置 ──
 DOMAIN-SUFFIX,alchemy.com
@@ -25,50 +60,136 @@ DOMAIN-SUFFIX,ankr.com
 DOMAIN-SUFFIX,chainid.network
 DOMAIN-SUFFIX,chainlist.org
 DOMAIN-SUFFIX,drpc.org
+DOMAIN-SUFFIX,helius-rpc.com
+DOMAIN-SUFFIX,helius.dev
 DOMAIN-SUFFIX,infura.io
+DOMAIN-SUFFIX,moralis.io
 DOMAIN-SUFFIX,publicnode.com
 DOMAIN-SUFFIX,quicknode.com
 DOMAIN-SUFFIX,quiknode.pro
-DOMAIN-SUFFIX,solana.com
-# 注: QuickNode 实际 RPC 地址使用 quiknode.pro；quicknode.com 无法覆盖。
+DOMAIN-SUFFIX,tenderly.co
+# 注: QuickNode 实际 RPC 使用 quiknode.pro；Helius 实际 Solana RPC 使用 mainnet.helius-rpc.com。
 
-# ── 公链与官方 RPC（避免落入交易所大类或 Telegram 公共分类） ──
+# ── 公链 / L2 与域名身份 ──
+DOMAIN-SUFFIX,abs.xyz
+DOMAIN-SUFFIX,aptosfoundation.org
+DOMAIN-SUFFIX,arbitrum.io
 DOMAIN-SUFFIX,base.org
+DOMAIN-SUFFIX,berachain.com
 DOMAIN-SUFFIX,bnbchain.org
+DOMAIN-SUFFIX,ens.domains
 DOMAIN-SUFFIX,ethereum.org
+DOMAIN-SUFFIX,hyperfoundation.org
+DOMAIN-SUFFIX,linea.build
+DOMAIN-SUFFIX,mantle.xyz
+DOMAIN-SUFFIX,megaeth.com
+DOMAIN-SUFFIX,monad.xyz
+DOMAIN-SUFFIX,optimism.io
+DOMAIN-SUFFIX,polygon.technology
+DOMAIN-SUFFIX,scroll.io
+DOMAIN-SUFFIX,solana.com
+DOMAIN-SUFFIX,soniclabs.com
+DOMAIN-SUFFIX,starknet.io
+DOMAIN-SUFFIX,sui.io
 DOMAIN-SUFFIX,ton.org
 DOMAIN-SUFFIX,toncenter.com
+DOMAIN-SUFFIX,unichain.org
+DOMAIN-SUFFIX,zksync.io
 
-# ── 区块链浏览器 ──
+# ── 区块浏览器 ──
+DOMAIN-SUFFIX,aptoscan.com
 DOMAIN-SUFFIX,arbiscan.io
 DOMAIN-SUFFIX,basescan.org
+DOMAIN-SUFFIX,berascan.com
+DOMAIN-SUFFIX,blockscout.com
 DOMAIN-SUFFIX,bscscan.com
 DOMAIN-SUFFIX,etherscan.io
+DOMAIN-SUFFIX,hypurrscan.io
+DOMAIN-SUFFIX,lineascan.build
+DOMAIN-SUFFIX,mantlescan.xyz
+DOMAIN-SUFFIX,mempool.space
+DOMAIN-SUFFIX,monadscan.com
+DOMAIN-SUFFIX,monadvision.com
+DOMAIN-SUFFIX,oklink.com
 DOMAIN-SUFFIX,polygonscan.com
+DOMAIN-SUFFIX,scrollscan.com
 DOMAIN-SUFFIX,solscan.io
+DOMAIN-SUFFIX,sonicscan.org
+DOMAIN-SUFFIX,starkscan.co
+DOMAIN-SUFFIX,suiscan.xyz
+DOMAIN-SUFFIX,suivision.xyz
+DOMAIN-SUFFIX,tonviewer.com
 DOMAIN-SUFFIX,tronscan.org
+DOMAIN-SUFFIX,uniscan.xyz
 
-# ── DeFi 与 DEX ──
+# ── DeFi / DEX / 借贷 / 收益 / RWA ──
 DOMAIN-SUFFIX,1inch.com
 DOMAIN-SUFFIX,1inch.io
 DOMAIN-SUFFIX,aave.com
+DOMAIN-SUFFIX,aerodrome.finance
+DOMAIN-SUFFIX,cow.fi
+DOMAIN-SUFFIX,curve.fi
+DOMAIN-SUFFIX,eigenlayer.xyz
+DOMAIN-SUFFIX,ethena.fi
+DOMAIN-SUFFIX,ether.fi
+DOMAIN-SUFFIX,euler.finance
+DOMAIN-SUFFIX,fluid.io
 DOMAIN-SUFFIX,jup.ag
+DOMAIN-SUFFIX,kamino.finance
+DOMAIN-SUFFIX,lido.fi
+DOMAIN-SUFFIX,meteora.ag
+DOMAIN-SUFFIX,morpho.org
+DOMAIN-SUFFIX,ondo.finance
+DOMAIN-SUFFIX,orca.so
 DOMAIN-SUFFIX,pancakeswap.finance
+DOMAIN-SUFFIX,pendle.finance
 DOMAIN-SUFFIX,raydium.io
+DOMAIN-SUFFIX,sky.money
+DOMAIN-SUFFIX,spark.fi
 DOMAIN-SUFFIX,uniswap.org
+DOMAIN-SUFFIX,velodrome.finance
+DOMAIN-SUFFIX,virtuals.io
 # 注: 当前官方 API 使用 api.1inch.com；保留 1inch.io 兼容原有访问。
 
 # ── 跨链路由与桥接 ──
+DOMAIN-SUFFIX,across.to
+DOMAIN-SUFFIX,debridge.com
+DOMAIN-SUFFIX,debridge.finance
 DOMAIN-SUFFIX,jumper.exchange
+DOMAIN-SUFFIX,layerzero.network
+DOMAIN-SUFFIX,layerzeroscan.com
 DOMAIN-SUFFIX,li.fi
+DOMAIN-SUFFIX,orbiter.finance
+DOMAIN-SUFFIX,relay.link
+DOMAIN-SUFFIX,stargate.finance
+DOMAIN-SUFFIX,wormhole.com
+DOMAIN-SUFFIX,wormholescan.io
 
-# ── 行情与链上数据 ──
+# ── 行情、链上数据、NFT 与治理 ──
+DOMAIN-SUFFIX,arkm.com
+DOMAIN-SUFFIX,birdeye.so
+DOMAIN-SUFFIX,blur.io
 DOMAIN-SUFFIX,coingecko.com
+DOMAIN-SUFFIX,coinglass.com
 DOMAIN-SUFFIX,coinmarketcap.com
 DOMAIN-SUFFIX,defillama.com
 DOMAIN-SUFFIX,dexscreener.com
 DOMAIN-SUFFIX,dextools.io
+DOMAIN-SUFFIX,dune.com
+DOMAIN-SUFFIX,galxe.com
+DOMAIN-SUFFIX,geckoterminal.com
+DOMAIN-SUFFIX,kaito.ai
+DOMAIN-SUFFIX,l2beat.com
 DOMAIN-SUFFIX,llama.fi
+DOMAIN-SUFFIX,magiceden.io
+DOMAIN-SUFFIX,nansen.ai
+DOMAIN-SUFFIX,opensea.io
+DOMAIN-SUFFIX,rootdata.com
+DOMAIN-SUFFIX,snapshot.box
+DOMAIN-SUFFIX,snapshot.org
+DOMAIN-SUFFIX,sosovalue.com
+DOMAIN-SUFFIX,tensor.trade
+DOMAIN-SUFFIX,tokenomist.ai
 # 注: DefiLlama 实际 API 使用 api.llama.fi 等地址。
 
 # ── 资讯平台 ──
@@ -76,4 +197,6 @@ DOMAIN-SUFFIX,coindesk.com
 DOMAIN-SUFFIX,cointelegraph.com
 DOMAIN-SUFFIX,foresightnews.pro
 DOMAIN-SUFFIX,panewslab.com
+DOMAIN-SUFFIX,techflowpost.com
 DOMAIN-SUFFIX,theblock.co
+DOMAIN-SUFFIX,theblockbeats.info
